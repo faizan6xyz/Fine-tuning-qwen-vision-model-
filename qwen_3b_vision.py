@@ -48,6 +48,7 @@ if __name__ == "__main__":
         image_location = input("Enter the image location for the model to see : ")
         if not  os.path.exists(image_location):
             print("image not found , try to enter the correct location ")
+            continue
         Image_Prompt = input("Enter the image question for the model to be asked (optional) : ")
-        Image_description = input("Enter the image question for the model to be told (optional) : ")
+        Image_description = input("Enter the image description for the model to be told (optional) : ")
         print(describe_image(image_path=image_location,about=Image_description if Image_description else None , prompt = Image_Prompt if Image_Prompt else None ))
